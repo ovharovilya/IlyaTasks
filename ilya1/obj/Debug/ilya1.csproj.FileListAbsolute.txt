@@ -1,0 +1,10 @@
+C:\Users\std\source\repos\ilya1\ilya1\bin\Debug\ilya1.exe.config
+C:\Users\std\source\repos\ilya1\ilya1\bin\Debug\ilya1.exe
+C:\Users\std\source\repos\ilya1\ilya1\bin\Debug\ilya1.pdb
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.csproj.AssemblyReference.cache
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.Form1.resources
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.Properties.Resources.resources
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.csproj.GenerateResource.cache
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.csproj.CoreCompileInputs.cache
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.exe
+C:\Users\std\source\repos\ilya1\ilya1\obj\Debug\ilya1.pdb
